@@ -33,3 +33,5 @@ Ce dossier contient les données utilisées dans l'exercice présenté en atelie
 Vous trouverez ici quelques guides qui vous permettront de vous lancer dans la pratique du *machine learning*. Le dossier contient notamment le guide de lancement (A venir!), les outils recommandés (A venir!) et la liste rapide des modèles recommandés (A venir!).
 
 # Licence
+
+Ce travail est disponible sous une licence Creative Commons CC BY 4.0 (voir le fichier LICENCE.md). Vous êtes libres de le réutiliser sous condition d'attribution à l'auteur. Une portion de ce travail contient également du contenu sous licence CC BY 4.0 attribué aux auteurs respectifs dans le fichier LICENCE.md
