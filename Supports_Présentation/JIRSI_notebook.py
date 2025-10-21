@@ -12,12 +12,19 @@ def _(mo):
 
 @app.cell
 def _():
+    # Les outils d'affichage du notebook
     import marimo as mo
+    # Le traitement des données
     import pandas as pd
     import numpy as np
+    # L'affichage des graphiques
     import seaborn as sns
     import matplotlib.pyplot as plt
     import matplotlib
+    # La gestion des fichiers du système
+    import pathlib
+    import os
+    # Les packages de machine learning
     from sklearn.preprocessing import StandardScaler
     from sklearn.model_selection import train_test_split
     from sklearn.neighbors import KNeighborsClassifier
@@ -34,6 +41,7 @@ def _():
         matplotlib,
         mo,
         np,
+        os,
         pd,
         plt,
         sns,
@@ -48,8 +56,17 @@ def _(mo):
 
 
 @app.cell
-def _(pd):
-    raw_data = pd.read_csv("data.csv", sep=";", encoding="iso_8859_9")
+def _(os):
+    os.getcwd()
+    return
+
+
+@app.cell
+def _(os, pd):
+    # On suppose que le notebook marimo est lancé dans la racine du dossier JIRSI_2025_Initiation_ML. Sinon vous pouvez mettre directement son chemin d'accès entre guillemets dans la variable ci-dessous: data_location = "chemin/vers/le/fichier/data_triage_dataset.csv"
+    data_location = os.path.join(os.getcwd(), "Données_Atelier", "data_triage_dataset.csv")
+
+    raw_data = pd.read_csv(data_location, sep=";", encoding="iso_8859_9")
     return (raw_data,)
 
 
